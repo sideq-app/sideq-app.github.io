@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page-bg: #fff8f5;
+  --color-surface-card: #ffffff;
+  --color-surface-raised: #fff1ec;
+  --color-border-subtle: #f0ddd5;
+  --color-brand-rose: #e8567f;
+  --color-rose-hover: #c93a63;
+  --color-rose-soft: #f7a8c0;
+  --color-chip-bg: #ffe3ea;
+  --color-chip-text: #b02a55;
+  --color-gold-accent: #d4a437;
+  --color-ink-primary: #2b1b1b;
+  --color-ink-muted: #7a6a6a;
+  --color-light-primary: #2b1b1b;
+  --color-light-on-primary: #ffffff;
+  --color-light-secondary: #b02a55;
+  --color-light-on-secondary: #ffffff;
+  --color-light-surface: #fff8f5;
+  --color-light-on-surface: #2b1b1b;
+  --color-light-surface-container: #fff1ec;
+  --color-light-on-surface-variant: #7a6a6a;
+  --color-light-outline: #f0ddd5;
+
+  --radius-sm: 8px;
+  --radius-default: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Boogaloo", sans-serif;
+  --font-headline: "Boogaloo", sans-serif;
+  --font-title: "Capriola", sans-serif;
+  --font-body: "Capriola", sans-serif;
+  --font-label: "Capriola", sans-serif;
+  --font-mono: "Sometype Mono", monospace;
+
+  --text-display-xl: 64px;
+  --text-display-xl--line-height: 68px;
+  --text-display-xl--letter-spacing: -0.5px;
+
+  --text-display-xl-mobile: 32px;
+  --text-display-xl-mobile--line-height: 38px;
+  --text-display-xl-mobile--letter-spacing: -0.25px;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 52px;
+  --text-display-lg--letter-spacing: -0.5px;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 38px;
+  --text-headline-lg--letter-spacing: -0.25px;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0px;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: 0px;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0px;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0px;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.25px;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 14px;
+  --text-mono-sm--letter-spacing: 0.5px;
+  --text-mono-sm--font-weight: 700;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 250ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    background-color: #fff8f5;
+    color: #2b1b1b;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #fff8f5;
+    color: #2b1b1b;
+    font-family: "Capriola", sans-serif;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.collage-shadow {
+  box-shadow: 0 10px 26px rgba(43, 27, 27, 0.08), 0 2px 6px rgba(43, 27, 27, 0.04);
+}
+
+@media (min-width: 1024px) {
+  .collage-shadow {
+    box-shadow: 0 14px 34px rgba(43, 27, 27, 0.08), 0 2px 8px rgba(43, 27, 27, 0.04);
+  }
+}
+
+.rose-glow-shadow {
+  box-shadow: 0 10px 24px rgba(232, 86, 127, 0.28);
+}
