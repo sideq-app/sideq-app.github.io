@@ -146,13 +146,13 @@ export function HeroSection() {
             </span>
             <div className="text-left">
               <span className="hidden sm:block font-body text-label-sm text-ink-muted">
-                For iOS &amp; Browser
+                Open in Browser
               </span>
               <span className="block font-title text-title-lg leading-tight sm:leading-normal">
                 Open Web App
               </span>
               <span className="sm:hidden block font-body text-label-sm text-ink-muted">
-                For iOS &amp; Browser
+                Open in Browser
               </span>
             </div>
           </a>
