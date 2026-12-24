@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { BRAND, LINKS } from '../config/links'
+import { BRAND } from '../config/links'
+import { useLatestRelease } from '../hooks/useLatestRelease'
 import { SideQLogoMark } from './Icons'
 
 const NAV_ITEMS = [
@@ -11,6 +12,7 @@ const NAV_ITEMS = [
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const { primaryApkUrl } = useLatestRelease()
 
   return (
     <header className="sticky top-0 z-30 w-full bg-page-bg border-b border-border-subtle px-gutter-md py-gutter-sm md:static md:border-b-0 md:px-0 md:py-gutter-sm">
@@ -53,7 +55,7 @@ export function Header() {
 
         <div className="flex items-center gap-gutter-sm order-2 lg:order-3">
           <a
-            href={LINKS.apkDownload}
+            href={primaryApkUrl}
             className="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-sm md:px-gutter-lg md:py-gutter-sm md:text-label-lg transition-transform duration-state-change ease-state-change active:scale-95 md:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-rose"
           >
             <span className="md:hidden">Get App</span>

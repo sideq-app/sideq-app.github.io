@@ -1,7 +1,8 @@
-import { LINKS } from '../config/links'
+import { useLatestRelease } from '../hooks/useLatestRelease'
 import { GlossyHeartsIllustration, HeartEyesSticker } from './Icons'
 
 export function ShowcaseSection() {
+  const { primaryApkUrl } = useLatestRelease()
   return (
     <section
       id="how-it-works"
@@ -56,7 +57,7 @@ export function ShowcaseSection() {
             Campus-only. Anonymous. No cringe.
           </h2>
           <a
-            href={LINKS.apkDownload}
+            href={primaryApkUrl}
             className="inline-flex items-center justify-center rounded-full border border-surface-card px-gutter-xl py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-rose-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-surface-card"
           >
             Get the App
