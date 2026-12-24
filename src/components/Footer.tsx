@@ -1,14 +1,13 @@
-import { BRAND } from '../config/links'
+import { BRAND, LINKS } from '../config/links'
 import { SideQLogoMark } from './Icons'
 
 export function Footer() {
   return (
     <footer
-      id="faq"
-      className="md:hidden pt-gutter-md pb-gutter-sm border-t border-border-subtle flex flex-col items-center text-center gap-gutter-xs"
+      className="pt-gutter-md pb-gutter-sm md:py-gutter-lg border-t border-border-subtle flex flex-col items-center text-center gap-gutter-xs"
     >
       <a href="#home" className="inline-flex items-center gap-gutter-xs">
-        <SideQLogoMark width={22} height={20} />
+        <SideQLogoMark width={24} height={24} />
         <span className="font-display text-headline-md text-ink-primary">{BRAND.name}</span>
       </a>
 
@@ -23,6 +22,15 @@ export function Footer() {
         <span> • </span>
         <a href="#campus" className="hover:text-rose-hover">
           Privacy
+        </a>
+        <span> • </span>
+        <a
+          href={LINKS.instagram}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-rose-hover"
+        >
+          Support (@app.sideq)
         </a>
       </p>
 

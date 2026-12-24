@@ -186,7 +186,7 @@ export function HeroSection() {
                   <a
                     key={arch}
                     href={release!.apkUrls[arch]}
-                    className="font-body text-label-sm text-ink-primary underline decoration-1 decoration-ink-muted underline-offset-2 hover:text-rose-hover hover:decoration-brand-rose focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-rose"
+                    className="font-body text-label-sm text-ink-primary hover:text-rose-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-rose"
                   >
                     {arch}
                   </a>

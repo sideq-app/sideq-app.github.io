@@ -1,3 +1,4 @@
+import { FaqSection } from './components/FaqSection'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { HeroSection } from './components/HeroSection'
@@ -11,6 +12,7 @@ export function App() {
         <main className="flex-1 flex flex-col justify-between gap-gutter-xl md:gap-0 px-gutter-md md:px-0 pt-gutter-lg md:pt-gutter-xl lg:pt-section pb-gutter-xl md:pb-0">
           <HeroSection />
           <ShowcaseSection />
+          <FaqSection />
           <Footer />
         </main>
       </div>

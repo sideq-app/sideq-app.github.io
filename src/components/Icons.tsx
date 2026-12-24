@@ -1,33 +1,24 @@
+import iconSvg from '../assets/icon.svg'
 import { colors } from '../theme/colors'
 
 export function SideQLogoMark({
   className = '',
   width = 36,
-  height = 34,
+  height = 36,
 }: {
   className?: string
   width?: number
   height?: number
 }) {
   return (
-    <svg
+    <img
+      src={iconSvg}
+      alt=""
       width={width}
       height={height}
-      viewBox="0 0 36 34"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
       className={className}
-    >
-      <path
-        d="M18 31.5C18 31.5 3.5 22.6 3.5 11.8C3.5 6.9 7.3 3 12 3C14.9 3 17.4 4.5 18 6.5C18.6 4.5 21.1 3 24 3C28.7 3 32.5 6.9 32.5 11.8C32.5 22.6 18 31.5 18 31.5Z"
-        fill={colors.rose}
-      />
-      <path
-        d="M18 9.5L19.9 14.1L24.5 16L19.9 17.9L18 22.5L16.1 17.9L11.5 16L16.1 14.1L18 9.5Z"
-        fill={colors.background}
-      />
-    </svg>
+    />
   )
 }
 

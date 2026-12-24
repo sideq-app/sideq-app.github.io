@@ -5,8 +5,6 @@ import { SideQLogoMark } from './Icons'
 
 const NAV_ITEMS = [
   { label: 'Home', href: '#home', active: true },
-  { label: 'How It Works', href: '#how-it-works', active: false },
-  { label: 'Campus', href: '#campus', active: false },
   { label: 'FAQ', href: '#faq', active: false },
 ] as const
 
@@ -22,9 +20,9 @@ export function Header() {
           className="inline-flex items-center gap-gutter-xs md:gap-gutter-sm group rounded-full pr-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-rose"
         >
           <SideQLogoMark
-            width={30}
-            height={28}
-            className="shrink-0 md:w-9 md:h-[34px] transition-transform duration-state-change ease-state-change group-hover:scale-105"
+            width={32}
+            height={32}
+            className="shrink-0 md:w-9 md:h-9 transition-transform duration-state-change ease-state-change group-hover:scale-105"
           />
           <span className="font-display text-headline-lg text-ink-primary tracking-tight">
             {BRAND.name}

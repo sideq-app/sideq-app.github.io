@@ -7,6 +7,7 @@ export const LINKS = {
   apkDownload:
     'https://github.com/sideq-app/sideq-app.github.io/releases/latest/download/sideq-arm64-v8a.apk',
   webApp: 'https://sideq.pages.dev',
+  instagram: 'https://www.instagram.com/app.sideq',
 } as const
 
 export const VERSION_MANIFEST_URL =
