@@ -1,5 +1,5 @@
 import { useLatestRelease } from '../hooks/useLatestRelease'
-import { GlossyHeartsIllustration, HeartEyesSticker } from './Icons'
+import { HeartEyesSticker } from './Icons'
 
 export function ShowcaseSection() {
   const { primaryApkUrl } = useLatestRelease()
@@ -9,9 +9,7 @@ export function ShowcaseSection() {
       aria-label="SideQ highlights"
       className="grid grid-cols-1 md:grid-cols-3 md:items-end gap-gutter-lg md:gap-gutter-xl md:pt-gutter-xl"
     >
-      <article className="rounded-lg bg-surface-raised border border-border-subtle p-gutter-lg flex items-center gap-gutter-md md:rounded-none md:bg-transparent md:border-0 md:p-0 md:pb-gutter-xl md:flex-col md:items-start md:gap-0">
-        <GlossyHeartsIllustration className="shrink-0 w-[72px] h-16 md:w-32 md:h-[104px] md:mb-gutter-md" />
-        <div>
+      <article className="rounded-lg bg-surface-raised border border-border-subtle p-gutter-lg flex items-center gap-gutter-md md:rounded-none md:bg-transparent md:border-0 md:p-0 md:pb-gutter-xl md:flex-col md:items-start md:gap-0">        <div>
           <p className="font-display text-display-lg-mobile sm:text-display-lg text-ink-primary tabular-nums mb-gutter-xs">
             24 hrs
           </p>
