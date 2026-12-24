@@ -3,28 +3,19 @@ import { LINKS } from '../config/links'
 
 const FAQ_ITEMS = [
   {
-    question: 'Who can join?',
+    question: 'What is a blind date?',
     answer:
-      'SideQ is built for college students. Sign in with your campus account to discover and join sidequests happening around your campus.',
+      "Turn on 'open to blind dates' and others can be instantly paired with you. You can also start one yourself anytime.",
   },
   {
-    question: 'Is it free?',
-    answer: 'Yes, SideQ is completely free to download and use.',
+    question: 'How does the 24-hour chat work?',
+    answer:
+      'You chat anonymously with another person for 24 hours. When time is up, you each decide whether you want to match.',
   },
   {
-    question: 'Will others know who I am?',
+    question: 'How do I report someone?',
     answer:
-      'Your identity stays private until you choose to reveal it. You control what you share and who you connect with on each sidequest.',
-  },
-  {
-    question: 'What happens after 24 hours?',
-    answer:
-      'Posts and sidequests expire after 24 hours to keep the feed fresh and focused on what is happening right now.',
-  },
-  {
-    question: 'How do I delete my account?',
-    answer:
-      'You can request account deletion directly from the app settings, or reach out to us on Instagram @app.sideq for help.',
+      'Use the report option in the app, and our team will review it.',
   },
 ] as const
 

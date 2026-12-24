@@ -1,4 +1,3 @@
-import { LINKS } from '../config/links'
 import { useLatestRelease } from '../hooks/useLatestRelease'
 import {
   BlushingSmileSticker,
@@ -147,28 +146,7 @@ export function HeroSection() {
             </div>
           </a>
 
-          <a
-            href={LINKS.webApp}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-full sm:rounded-md bg-surface-card border border-border-subtle text-ink-primary px-gutter-lg py-gutter-sm shadow-sm transition-transform duration-state-change ease-state-change active:scale-[0.98] sm:hover:-translate-y-0.5 hover:border-rose-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-rose"
-          >
-            <span
-              className="material-symbols-outlined text-headline-md sm:text-headline-lg text-ink-primary"
-              aria-hidden="true"
-            >
-              language
-            </span>
-            <div className="text-left">
-              <span className="hidden sm:block font-body text-label-sm text-ink-muted">
-                Open in Browser
-              </span>
-              <span className="block font-title text-title-lg leading-tight sm:leading-normal">
-                Open Web App
-              </span>
-              <span className="sm:hidden block font-body text-label-sm text-ink-muted">
-                Open in Browser
-              </span>
-            </div>
-          </a>
+
         </div>
 
         {(versionLabel || altArches.length > 0) && (
