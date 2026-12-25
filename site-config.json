@@ -1,0 +1,8 @@
+{
+  "_modes": {
+    "coming_soon": "Shows the Coming Soon landing page",
+    "countdown": "Shows the launch countdown timer",
+    "live": "Shows the live site with APK download"
+  },
+  "mode": "coming_soon"
+}

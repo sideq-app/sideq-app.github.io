@@ -1,8 +1,10 @@
 import { useLatestRelease } from '../hooks/useLatestRelease'
+import { type SiteMode } from '../hooks/useSiteConfig'
 import { HeartEyesSticker } from './Icons'
 
-export function ShowcaseSection() {
+export function ShowcaseSection({ mode }: { mode: SiteMode }) {
   const { primaryApkUrl } = useLatestRelease()
+  const showDownload = mode === 'live'
   return (
     <section
       id="how-it-works"
@@ -54,12 +56,14 @@ export function ShowcaseSection() {
           <h2 className="font-body text-headline-md text-light-on-primary text-balance leading-snug">
             Campus-only. Anonymous. No cringe.
           </h2>
-          <a
-            href={primaryApkUrl}
-            className="inline-flex items-center justify-center rounded-full border border-surface-card px-gutter-xl py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-rose-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-surface-card"
-          >
-            Get the App
-          </a>
+          {showDownload && (
+            <a
+              href={primaryApkUrl}
+              className="inline-flex items-center justify-center rounded-full border border-surface-card px-gutter-xl py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-rose-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-surface-card"
+            >
+              Get the App
+            </a>
+          )}
         </div>
       </article>
 

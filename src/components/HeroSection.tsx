@@ -8,8 +8,9 @@ import {
   SquiggleArrowRight,
   StarburstBadge,
 } from './Icons'
+import { type SiteMode } from '../hooks/useSiteConfig'
 
-export function HeroSection() {
+export function HeroSection({ mode }: { mode: SiteMode }) {
   const { release, primaryApkUrl } = useLatestRelease()
   const altArches = (['armeabi-v7a', 'x86_64'] as const).filter(
     (arch) =>
@@ -60,7 +61,7 @@ export function HeroSection() {
 
         <div className="absolute left-0 top-44 max-w-[230px] rounded-lg bg-surface-card px-gutter-md py-gutter-md collage-shadow border border-border-subtle text-left">
           <p className="font-body text-label-sm text-ink-muted text-pretty">
-            someone on campus already picked you.
+            your next sidequest is on campus.
           </p>
         </div>
 
@@ -122,31 +123,39 @@ export function HeroSection() {
           id="download"
           className="w-full sm:w-auto flex flex-col sm:flex-row flex-wrap items-center justify-center gap-gutter-sm sm:gap-gutter-md pt-gutter-xs sm:pt-gutter-sm"
         >
-          <a
-            id="apk-download-link"
-            href={primaryApkUrl}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-full sm:rounded-md bg-brand-rose sm:bg-surface-card text-light-on-primary sm:text-ink-primary border border-transparent sm:border-border-subtle px-gutter-lg py-gutter-sm rose-glow-shadow sm:shadow-sm transition-transform duration-state-change ease-state-change active:scale-[0.98] hover:bg-rose-hover sm:hover:bg-surface-card sm:hover:-translate-y-0.5 sm:hover:border-rose-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-rose"
-          >
-            <span
-              className="material-symbols-outlined text-headline-md sm:text-headline-lg text-light-on-primary sm:text-ink-primary"
-              aria-hidden="true"
+          {mode === 'live' && (
+            <a
+              id="apk-download-link"
+              href={primaryApkUrl}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-full sm:rounded-md bg-brand-rose sm:bg-surface-card text-light-on-primary sm:text-ink-primary border border-transparent sm:border-border-subtle px-gutter-lg py-gutter-sm rose-glow-shadow sm:shadow-sm transition-transform duration-state-change ease-state-change active:scale-[0.98] hover:bg-rose-hover sm:hover:bg-surface-card sm:hover:-translate-y-0.5 sm:hover:border-rose-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-rose"
             >
-              android
-            </span>
-            <div className="text-left">
-              <span className="hidden sm:block font-body text-label-sm text-ink-muted">
-                Direct for Android
+              <span
+                className="material-symbols-outlined text-headline-md sm:text-headline-lg text-light-on-primary sm:text-ink-primary"
+                aria-hidden="true"
+              >
+                android
               </span>
-              <span className="block font-title text-title-lg leading-tight sm:leading-normal">
-                Download APK
-              </span>
-              <span className="sm:hidden block font-body text-label-sm text-light-on-primary opacity-90">
-                Direct for Android
+              <div className="text-left">
+                <span className="hidden sm:block font-body text-label-sm text-ink-muted">
+                  Direct for Android
+                </span>
+                <span className="block font-title text-title-lg leading-tight sm:leading-normal">
+                  Download APK
+                </span>
+                <span className="sm:hidden block font-body text-label-sm text-light-on-primary opacity-90">
+                  Direct for Android
+                </span>
+              </div>
+            </a>
+          )}
+
+          {mode !== 'live' && (
+            <div className="w-full sm:w-auto inline-flex items-center justify-center rounded-full sm:rounded-md bg-surface-card text-ink-primary border border-border-subtle px-gutter-lg py-gutter-sm shadow-sm">
+              <span className="font-title text-title-lg leading-tight sm:leading-normal">
+                Coming Soon
               </span>
             </div>
-          </a>
-
-
+          )}
         </div>
 
         {(versionLabel || altArches.length > 0) && (
@@ -177,7 +186,7 @@ export function HeroSection() {
         <div className="w-full flex lg:hidden flex-wrap items-center justify-between sm:justify-center gap-gutter-sm sm:gap-gutter-md pt-gutter-sm md:pt-gutter-md">
           <div className="rounded-lg bg-surface-card px-gutter-md py-gutter-sm collage-shadow border border-border-subtle">
             <p className="font-body text-label-sm text-ink-muted">
-              someone on campus already picked you.
+              your next sidequest is on campus.
             </p>
           </div>
           <div
