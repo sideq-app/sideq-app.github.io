@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Counter } from './Counter'
 import {
   BlushingSmileSticker,
+  DemoStampBadge,
   GoldSparkleSticker,
   RoseHeartSticker,
   SquiggleArrowLeft,
@@ -122,6 +123,7 @@ export function CountdownSection() {
         </div>
 
         <SquiggleArrowRight className="absolute right-2 top-40" />
+        <DemoStampBadge />
       </div>
 
       <div className="relative z-10 w-full max-w-2xl mx-auto text-center flex flex-col items-center gap-gutter-md">
@@ -196,7 +198,7 @@ function CountdownSeparator() {
 
 function CountdownUnit({ value, label }: { value: number; label: string }) {
   return (
-    <div className="flex flex-col items-center min-w-[60px] sm:min-w-[84px] rounded-lg bg-surface-raised border border-border-subtle/80 px-gutter-xs py-gutter-sm sm:px-gutter-md sm:py-gutter-md">
+    <div className="flex flex-col items-center min-w-[52px] sm:min-w-[76px] px-gutter-xs py-gutter-xs sm:px-gutter-sm">
       <Counter
         value={value}
         minDigits={2}

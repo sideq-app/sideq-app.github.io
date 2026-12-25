@@ -53,7 +53,7 @@ export function useSiteConfig() {
       .catch((err) => {
         if (!cancelled) {
           setError(err instanceof Error ? err.message : 'site config error')
-          setMode(getModeFallback())
+          setMode('coming_soon')
         }
       })
       .finally(() => {
