@@ -26,12 +26,6 @@ async function loadSiteConfig(): Promise<SiteConfig> {
   return parsed
 }
 
-function getModeFallback(): SiteMode {
-  const now = Date.now()
-  const target = new Date('2027-02-01T00:00:00Z').getTime()
-  if (now >= target) return 'live'
-  return 'countdown'
-}
 
 export function useSiteConfig() {
   const [mode, setMode] = useState<SiteMode>('coming_soon')
